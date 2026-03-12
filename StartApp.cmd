@@ -1,0 +1,1 @@
+START "" "C:\Program Files\Google\Chrome\Application\chrome.exe" --app="http://localhost:5001/"
